@@ -5,103 +5,71 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Digital Academic Portfolio | ISC101</title>
-  <!-- Basic Google Fonts for clean typography (with system fallbacks) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- ========================
-       HEADER & NAVIGATION
-       ======================== -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-container">
+  <!-- HEADER & NAVIGATION -->
+  <header class="masthead">
+    <div class="container masthead-top">
       <a href="#home" class="brand">
         <img src="images/logo.jpg" alt="Portfolio Logo" class="brand-logo">
-        <span class="brand-name">Stewart L. Jain III</span>
+        <span class="brand-text">
+          <strong>Stewart L. Jain III</strong>
+          <small>Digital Academic Portfolio &bull; ISC101</small>
+        </span>
       </a>
-
-      <div class="nav-actions">
-        <!-- Dark / Light Mode Toggle Button -->
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode"
-          title="Toggle Dark/Light Mode">
-          <span class="theme-icon" id="themeIcon">🌙</span>
-        </button>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-
-      <nav class="nav-links" id="navLinks">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About Me</a>
-        <a href="#accomplishments" class="nav-link">Accomplishments</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#reflection" class="nav-link">Reflection</a>
-      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">&#9776;</button>
     </div>
+
+    <nav class="nav-bar">
+      <div class="container nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#accomplishments">Accomplishments</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#reflection">Reflection</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <!-- ========================
-         1. HOME (HERO SECTION)
-         ======================== -->
-    <section id="home" class="hero">
-      <!-- Golden-yellow organic background shape on the right (matching sample UI) -->
-      <div class="hero-blob" aria-hidden="true">
-        <svg viewBox="0 0 720 630" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <path fill="#FDC435"
-            d="M128,0 L720,0 L720,510 C600,610 420,645 275,585 C140,528 190,415 95,355 C-5,292 -10,165 78,80 C105,54 118,24 128,0 Z" />
-        </svg>
-      </div>
 
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
       <div class="container hero-container">
-        <div class="hero-content">
-          <p class="hero-role">IT &amp; COMPUTING STUDENT</p>
-          <h1 class="hero-title">Hello, my name is Stewart Jain III</h1>
-          <p class="hero-course">
-            <strong>ISC101 – Introduction to Computing</strong> &bull; BSIS 1-C
-            &bull; State University of Northern
-            Negros
+        <div class="hero-text">
+          <p class="small-label">IT &amp; Computing Student</p>
+          <h1>Hello, my name is Stewart Jain III</h1>
+          <p class="course-line">
+            <strong>ISC101 – Introduction to Computing</strong><br>
+            BSIS 1-C &bull; State University of Northern Negros
           </p>
-          <p class="hero-description">
-            Welcome to my Digital Academic Portfolio. This website showcases my academic activities,
-            computing projects, skills developed, and learning reflections throughout ISC101.
+          <p>
+            Welcome to my Digital Academic Portfolio. This website shows my academic activities,
+            computing projects, skills, and what I learned in ISC101.
           </p>
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">Projects</a>
-            <a href="#about" class="btn btn-outline">About Me</a>
-          </div>
+          <p>
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#about" class="btn btn-light">About Me</a>
+          </p>
         </div>
 
-        <div class="hero-image-wrapper">
-          <img src="images/thirdy.jpg" alt="Portrait of Stewart Jain III, IT & Computing Student" class="hero-image">
+        <div class="hero-photo">
+          <img src="images/thirdy.jpg" alt="Photo of Stewart Jain III">
         </div>
       </div>
     </section>
 
-    <!-- ========================
-         2. ABOUT ME
-         ======================== -->
-    <section id="about" class="section">
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="section section-gray">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">About Me</h2>
-          <div class="title-underline"></div>
-        </div>
+        <h2>About Me</h2>
 
-        <div class="about-grid">
-          <div class="about-card">
+        <div class="two-columns">
+          <div class="box">
             <h3>Student Profile</h3>
             <p>
               I am a first-year <strong>Bachelor of Science in Information Systems (BSIS)</strong>
@@ -115,334 +83,218 @@
             </p>
           </div>
 
-          <div class="about-info-card">
+          <div class="box">
             <h3>Academic Information</h3>
-            <ul class="info-list">
-              <li><span>Course:</span> ISC101 – Introduction to Computing</li>
-              <li><span>Program:</span> BS in Information System</li>
-              <li><span>Year &amp; Section:</span> 1st Year – Section C</li>
-              <li><span>Institution:</span> State University of Northern Negros</li>
-              <li><span>Interests:</span> Web Design, Coding Basics, UI Layout</li>
-            </ul>
+            <table class="info-table">
+              <tr><th>Course</th><td>ISC101 – Introduction to Computing</td></tr>
+              <tr><th>Program</th><td>BS in Information Systems</td></tr>
+              <tr><th>Year &amp; Section</th><td>1st Year – Section C</td></tr>
+              <tr><th>School</th><td>State University of Northern Negros</td></tr>
+              <tr><th>Interests</th><td>Web Design, Coding Basics, UI Layout</td></tr>
+            </table>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========================
-         3. ACADEMIC ACCOMPLISHMENTS
-         ======================== -->
-    <section id="accomplishments" class="section section-alt">
+    <!-- 3. ACADEMIC ACCOMPLISHMENTS -->
+    <section id="accomplishments" class="section">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Academic Accomplishments</h2>
-          <div class="title-underline"></div>
-          <p class="section-subtitle">
-            A collection of my ISC101 activities, assignments, and laboratory exercises.
-          </p>
-        </div>
+        <h2>Academic Accomplishments</h2>
+        <p class="section-note">Activities I completed in ISC101. Click an image to enlarge it.</p>
 
-        <!-- Simple JavaScript Filter Buttons -->
-        <div class="filter-buttons" id="filterButtons">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="activity">Activities</button>
-          <button class="filter-btn" data-filter="assignment">Assignments</button>
-          <button class="filter-btn" data-filter="lab">Lab Exercises</button>
-        </div>
-
-        <div class="cards-grid" id="accomplishmentsGrid">
-          <article class="card accomplishment-card" data-category="activity">
-            <span class="badge">Activity 1</span>
-            <h3>Computer Hardware &amp; Software</h3>
+        <div class="two-columns">
+          <div class="box accomplishment">
+            <img src="images/accomplishment-timeline.jpg"
+              alt="Chronology of Computing timeline"
+              class="zoomable">
+            <h3>Chronology of Computing: A Timeline of Key Milestones</h3>
             <p>
-              Identified input, output, storage, and processing components and classified system vs.
-              application software.
+              A timeline of 11 important events in computing history, from the abacus and
+              Charles Babbage's Analytical Engine to the ENIAC, the transistor, the integrated
+              circuit, ARPANET, the World Wide Web, and the first iPhone. Each milestone lists its
+              inventor, a short description, why it is important, and the source.
             </p>
-            <p class="card-meta">Score: 20/20 &bull; Completed</p>
-          </article>
-
-          <article class="card accomplishment-card" data-category="assignment">
-            <span class="badge">Assignment 1</span>
-            <h3>Number System Conversions</h3>
-            <p>
-              Practiced converting between binary, decimal, octal, and hexadecimal representations
-              with step-by-step solutions.
-            </p>
-            <p class="card-meta">Score: 25/25 &bull; Completed</p>
-          </article>
-
-          <article class="card accomplishment-card" data-category="lab">
-            <span class="badge">Lab Exercise 1</span>
-            <h3>Basic HTML5 Page Structure</h3>
-            <p>
-              Created a structured web page using semantic HTML tags including headings, lists,
-              tables, links, and images.
-            </p>
-            <p class="card-meta">Status: Checked &bull; Completed</p>
-          </article>
-
-          <article class="card accomplishment-card" data-category="lab">
-            <span class="badge">Lab Exercise 2</span>
-            <h3>CSS Styling &amp; Box Model</h3>
-            <p>
-              Applied colors, typography, padding, margins, and Flexbox layout to organize content
-              cleanly on screen.
-            </p>
-            <p class="card-meta">Status: Checked &bull; Completed</p>
-          </article>
-
-          <article class="card accomplishment-card" data-category="activity">
-            <span class="badge">Activity 2</span>
-            <h3>Algorithm &amp; Flowcharting</h3>
-            <p>
-              Designed clear pseudocode and flowcharts for everyday computing problems such as grade
-              computation and average calculation.
-            </p>
-            <p class="card-meta">Score: 19/20 &bull; Completed</p>
-          </article>
-
-          <article class="card accomplishment-card" data-category="assignment">
-            <span class="badge">Assignment 2</span>
-            <h3>Digital Citizenship &amp; Ethics</h3>
-            <p>
-              Wrote a short reflection paper on online privacy, proper citation, and safe computing
-              habits for students.
-            </p>
-            <p class="card-meta">Score: 20/20 &bull; Completed</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================
-         4. PROJECTS
-         ======================== -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Projects</h2>
-          <div class="title-underline"></div>
-          <p class="section-subtitle">
-            Completed individual and group projects for ISC101.
-          </p>
-        </div>
-
-        <div class="projects-list">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <div class="project-info">
-              <span class="project-tag">Individual Project</span>
-              <h3>Digital Academic Portfolio Website</h3>
-              <p>
-                A responsive personal portfolio built with basic HTML, CSS, and JavaScript to
-                organize and present all six required ISC101 portfolio sections.
-              </p>
-              <button class="btn btn-outline btn-sm view-project-btn" data-title="Digital Academic Portfolio Website"
-                data-type="Individual Project • HTML, CSS, Basic JS"
-                data-details="Built from scratch using semantic HTML5, custom CSS Flexbox/Grid layouts, and simple JavaScript for mobile navigation, accomplishment filtering, and modal previews.">
-                View Details
-              </button>
-            </div>
-            <div class="project-preview">
-              <img src="images/project1.jpg" alt="Digital Academic Portfolio Website preview" class="project-img">
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card project-card-reverse">
-            <div class="project-info">
-              <span class="project-tag">Group Project</span>
-              <h3>Computing Basics Study Guide</h3>
-              <p>
-                A collaborative beginner's guide summarizing computer hardware, operating systems,
-                and internet safety for fellow first-year students.
-              </p>
-              <button class="btn btn-outline btn-sm view-project-btn" data-title="Computing Basics Study Guide"
-                data-type="Group Project (3 Members) • Documentation &amp; Web Page"
-                data-details="Worked with two classmates to research hardware components, organize clear diagrams, and format the guide into a readable summary page.">
-                View Details
-              </button>
-            </div>
-            <div class="project-preview">
-              <img src="images/project2.jpg" alt="Computing Basics Study Guide preview" class="project-img">
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card">
-            <div class="project-info">
-              <span class="project-tag">Individual Mini-Project</span>
-              <h3>Student Grade Average Calculator</h3>
-              <p>
-                A simple interactive web page using basic JavaScript variables and functions to
-                compute the average of quiz and activity scores.
-              </p>
-              <button class="btn btn-outline btn-sm view-project-btn" data-title="Student Grade Average Calculator"
-                data-type="Individual Mini-Project • HTML &amp; Basic JavaScript"
-                data-details="Practiced basic form inputs, click events, and arithmetic operations in JavaScript to display instant feedback to the user.">
-                View Details
-              </button>
-            </div>
-            <div class="project-preview">
-              <img src="images/project3.jpg" alt="Student Grade Average Calculator preview" class="project-img">
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================
-         5. SKILLS
-         ======================== -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Skills</h2>
-          <div class="title-underline"></div>
-          <p class="section-subtitle">
-            Computing skills, tools, and competencies practiced during ISC101.
-          </p>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>HTML5 Basics</h3>
-              <span>85%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 85%;"></div>
-            </div>
-            <p>Semantic structure, headings, lists, links, images, and forms.</p>
           </div>
 
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>CSS3 &amp; Page Layout</h3>
-              <span>80%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 80%;"></div>
-            </div>
-            <p>Colors, fonts, box model, Flexbox, Grid, and responsive styling.</p>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>Basic JavaScript</h3>
-              <span>65%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 65%;"></div>
-            </div>
-            <p>Variables, functions, DOM selection, and simple click events.</p>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>Computer Systems &amp; OS</h3>
-              <span>80%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 80%;"></div>
-            </div>
-            <p>Hardware components, file management, and basic troubleshooting.</p>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>Productivity Tools</h3>
-              <span>90%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 90%;"></div>
-            </div>
-            <p>Document formatting, spreadsheets, and slide presentations.</p>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-header">
-              <h3>Logic &amp; Flowcharting</h3>
-              <span>75%</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="width: 75%;"></div>
-            </div>
-            <p>Breaking problems into clear steps, pseudocode, and flowcharts.</p>
+          <div class="box accomplishment">
+            <img src="images/accomplishment-data-info.jpg"
+              alt="Data to Information worksheet"
+              class="zoomable">
+            <h3>Data to Information: Analyze, Visualize, and Decide!</h3>
+            <p>
+              A worksheet on student online learning performance. I analyzed the quiz scores of
+              10 students, computed the class average (80), organized the data in a table, made a
+              bar chart, and identified which students may need extra academic support based on
+              the results.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========================
-         6. REFLECTION
-         ======================== -->
-    <section id="reflection" class="section">
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="section section-gray">
       <div class="container">
-        <div class="section-header">
-          <h2 class="section-title">Reflection</h2>
-          <div class="title-underline"></div>
-          <p class="section-subtitle">
-            Personal learning journey in ISC101 – Introduction to Computing.
+        <h2>Projects</h2>
+        <p class="section-note">Completed individual and group projects for ISC101.</p>
+
+        <div class="project">
+          <img src="images/project1.jpg" alt="Digital Academic Portfolio Website preview">
+          <div class="project-text">
+            <p class="small-label">Individual Project</p>
+            <h3>Digital Academic Portfolio Website</h3>
+            <p>
+              A responsive personal portfolio built with basic HTML, CSS, and JavaScript to
+              organize and present all six required ISC101 portfolio sections.
+            </p>
+            <button class="btn btn-light view-project-btn"
+              data-title="Digital Academic Portfolio Website"
+              data-type="Individual Project • HTML, CSS, Basic JS"
+              data-details="Built from scratch using semantic HTML5, custom CSS Flexbox/Grid layouts, and simple JavaScript for mobile navigation and image previews.">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="images/project2.jpg" alt="Computing Basics Study Guide preview">
+          <div class="project-text">
+            <p class="small-label">Group Project</p>
+            <h3>Computing Basics Study Guide</h3>
+            <p>
+              A collaborative beginner's guide summarizing computer hardware, operating systems,
+              and internet safety for fellow first-year students.
+            </p>
+            <button class="btn btn-light view-project-btn"
+              data-title="Computing Basics Study Guide"
+              data-type="Group Project (3 Members) • Documentation &amp; Web Page"
+              data-details="Worked with two classmates to research hardware components, organize clear diagrams, and format the guide into a readable summary page.">
+              View Details
+            </button>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="images/project3.jpg" alt="Student Grade Average Calculator preview">
+          <div class="project-text">
+            <p class="small-label">Individual Mini-Project</p>
+            <h3>Student Grade Average Calculator</h3>
+            <p>
+              A simple interactive web page using basic JavaScript variables and functions to
+              compute the average of quiz and activity scores.
+            </p>
+            <button class="btn btn-light view-project-btn"
+              data-title="Student Grade Average Calculator"
+              data-type="Individual Mini-Project • HTML &amp; Basic JavaScript"
+              data-details="Practiced basic form inputs, click events, and arithmetic operations in JavaScript to display instant feedback to the user.">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-note">Computing skills and tools I practiced during ISC101.</p>
+
+        <table class="skills-table">
+          <tr><th>Skill</th><th>Level</th><th>What I can do</th></tr>
+          <tr><td>HTML5 Basics</td><td>85%</td><td>Headings, lists, links, images, tables, and forms.</td></tr>
+          <tr><td>CSS3 &amp; Page Layout</td><td>80%</td><td>Colors, fonts, box model, Flexbox, Grid, and responsive styling.</td></tr>
+          <tr><td>Basic JavaScript</td><td>65%</td><td>Variables, functions, DOM selection, and simple click events.</td></tr>
+          <tr><td>Computer Systems &amp; OS</td><td>80%</td><td>Hardware components, file management, and basic troubleshooting.</td></tr>
+          <tr><td>Productivity Tools</td><td>90%</td><td>Document formatting, spreadsheets, and slide presentations.</td></tr>
+          <tr><td>Logic &amp; Flowcharting</td><td>75%</td><td>Breaking problems into steps, pseudocode, and flowcharts.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. REFLECTION -->
+    <section id="reflection" class="section section-gray">
+      <div class="container">
+        <h2>Reflection</h2>
+        <p class="section-note">
+          What I learned in ISC101 – Introduction to Computing, based on my two accomplishments:
+          the Chronology of Computing timeline and the Data to Information worksheet.
+        </p>
+
+        <div class="box">
+          <h3>What I Learned</h3>
+          <p>
+            From the <strong>Chronology of Computing timeline</strong>, I learned that computers
+            did not appear all at once. They developed step by step, from the abacus and
+            Babbage's Analytical Engine to the ENIAC, the transistor, the integrated circuit,
+            ARPANET, the World Wide Web, and the first iPhone. Each invention made computing
+            smaller, faster, and easier for people to use.
+          </p>
+          <p>
+            From the <strong>Data to Information worksheet</strong>, I learned that raw data, such
+            as the quiz scores of 10 students, becomes useful information only after it is
+            organized, computed, and explained. Finding the class average of 80 and making a bar
+            chart helped me see which students did well and which ones needed extra support.
           </p>
         </div>
 
-        <div class="reflection-grid">
-          <article class="reflection-card">
-            <h3>What I Learned</h3>
-            <p>
-              In ISC101, I learned how computer hardware and software work together, how data is
-              represented using number systems, and how to organize information on the web using
-              clean HTML and CSS. I also learned the importance of planning layouts before writing code.
-            </p>
-          </article>
+        <div class="box">
+          <h3>Challenges Encountered</h3>
+          <p>
+            In the timeline activity, the hardest part was choosing the key milestones and
+            checking each inventor, year, and source so the facts were correct. In the worksheet,
+            I had to be careful when computing the average and when deciding which scores were
+            below it. A small mistake in adding the scores would have changed the whole result.
+          </p>
+        </div>
 
-          <article class="reflection-card">
-            <h3>Challenges Encountered</h3>
-            <p>
-              At first, aligning elements with CSS and making sections look neat on both desktop and
-              mobile screens was challenging. Debugging small syntax mistakes in HTML tags and
-              JavaScript selectors also took patience and careful checking.
-            </p>
-          </article>
+        <div class="box">
+          <h3>How the Two Activities Connect</h3>
+          <p>
+            Both activities show how computing helps people. The timeline shows how technology
+            grew over time, and the worksheet shows how data can be turned into information that
+            helps in making decisions, like helping students who need more lessons. Together, they
+            taught me that computers are not only machines but tools for solving real problems.
+          </p>
+        </div>
 
-          <article class="reflection-card">
-            <h3>How I Improved</h3>
-            <p>
-              Through regular lab exercises and building this portfolio, I became more confident
-              reading my own code, testing links and images before submission, and breaking big
-              tasks into small, manageable steps.
-            </p>
-          </article>
+        <div class="box">
+          <h3>How I Improved</h3>
+          <p>
+            After these activities, I became more careful in checking my sources and my
+            computations. I also improved in presenting information clearly, using timelines,
+            tables, and charts. I applied the same habits in building this portfolio, where I
+            organized my work into clear sections and tested everything before submitting.
+          </p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========================
-       FOOTER
-       ======================== -->
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-content">
-      <div class="footer-brand">
-        <img src="images/logo.jpg" alt="Portfolio Logo" class="footer-logo">
-        <span>Stewart Jain III &bull; ISC101 Digital Academic Portfolio</span>
-      </div>
-      <p class="footer-note">
-        State University of Northern Negros &bull; Built with Basic HTML, CSS &amp; JavaScript
-      </p>
+    <div class="container">
+      <p>Stewart L. Jain III &bull; ISC101 Digital Academic Portfolio</p>
+      <p>State University of Northern Negros &bull; Built with HTML, CSS &amp; JavaScript</p>
     </div>
   </footer>
 
-  <!-- ========================
-       SIMPLE PROJECT MODAL
-       ======================== -->
-  <div class="modal" id="projectModal" aria-hidden="true">
+  <!-- PROJECT DETAILS POPUP -->
+  <div class="modal" id="projectModal">
     <div class="modal-box">
-      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
-      <p class="modal-type" id="modalType"></p>
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <p class="small-label" id="modalType"></p>
       <h3 id="modalTitle"></h3>
       <p id="modalDetails"></p>
+    </div>
+  </div>
+
+  <!-- IMAGE POPUP -->
+  <div class="modal" id="imageModal">
+    <div class="modal-box modal-image-box">
+      <button class="modal-close" id="imageClose" aria-label="Close">&times;</button>
+      <img id="modalImage" src="" alt="">
     </div>
   </div>
 
